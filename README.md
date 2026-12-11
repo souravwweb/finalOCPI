@@ -1,5 +1,7 @@
 # Current — eMSP console
 
+See [Project documentation](PROJECT_DOCUMENTATION.md) for the application overview, features, architecture, APIs and limitations.
+
 A development driver-facing eMSP app that connects to the Rally OCPI Mock Hub. It uses Leaflet and OpenStreetMap tiles to discover stations, select an available connector, and request a charging session. The browser communicates only with the local Node backend; the backend discovers the hub's OCPI endpoints and performs requests with its stored credentials.
 
 ## Start
